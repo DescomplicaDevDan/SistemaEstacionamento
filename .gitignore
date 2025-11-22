@@ -1,0 +1,13 @@
+# Arquivos gerados pelo Java
+*.class
+*.jar
+/bin/
+/out/
+.classpath
+.project
+
+# Arquivos do IDE (VS Code)
+.vscode/
+
+# Logs e outros
+*.log
