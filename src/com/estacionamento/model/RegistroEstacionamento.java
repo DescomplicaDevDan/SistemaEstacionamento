@@ -1,4 +1,4 @@
-package src.com.estacionamento.model;
+package com.estacionamento.model;
 
 import java.time.LocalDateTime;
 import java.time.Duration;

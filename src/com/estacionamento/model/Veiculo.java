@@ -1,4 +1,4 @@
-package src.com.estacionamento.model;
+package com.estacionamento.model;
 
 public class Veiculo {
     
@@ -16,7 +16,7 @@ public class Veiculo {
         return placa;
     }
 
-    public String getmodelo() {
+    public String getModelos() {
         return modelo;
     }
 
