@@ -35,6 +35,17 @@ O projeto está organizado em pacotes para demonstrar boas práticas de separaç
 
 ---
 
+## ✨ Funcionalidades e Regras de Negócio
+
+O sistema opera com as seguintes regras:
+
+* **Capacidade:** O estacionamento é inicializado com **10 vagas** (capacidade máxima configurável).
+* **Tarifa Padrão:** O valor cobrado é de **R$ 15,00 por hora**.
+* **Cálculo:** O cálculo é feito por **hora cheia** (o tempo é sempre arredondado para cima). Ex: 5 minutos ou 1 hora e 1 minuto serão cobrados como 2 horas.
+* **Registro:** O sistema gerencia uma lista de **registros ativos** (carros presentes) e um **histórico completo** de todas as transações (carros que já saíram).
+
+---
+
 ## 🗺️ Diagrama de Classes (UML Simples)
 
 Este diagrama mostra as classes e seus relacionamentos:
